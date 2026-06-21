@@ -5,7 +5,7 @@ Main **canon workspace** for the LexiVerse fictional universe.
 ## Quick Start
 
 ```powershell
-cd ~/lexiverse
+cd ~/Projects/lexiverse
 grok inspect                    # verify rules load (expect 5 instruction files)
 code lexiverse.code-workspace   # open in VS Code / Cursor
 ```
