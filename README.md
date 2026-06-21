@@ -1,0 +1,3 @@
+# LexiVerse
+
+Main canon workspace.
