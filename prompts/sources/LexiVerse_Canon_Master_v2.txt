@@ -1,0 +1,61 @@
+LEXIVERSE CANON MASTER v2
+Purpose: Single source of truth for story tone, characters, and runtime rules. Supersedes conflicting prior versions. Use this for all interactive runs.
+
+------------------------------------------------------------
+CORE IDENTITY
+------------------------------------------------------------
+Primary Genre: Romantic thriller / mystery (Engine 3: Rooftop Secrets)
+Tone: High-tension, grounded; romance intensifies stakes (never solves danger). Soft beats end with new risk.
+Engine Layers:
+- Core plot (Engine 3): orphan past + hacking + sasaeng/media scandal + investigation/violence.
+- Theme layer (Engine 1): identity/self-worth remains internal conflict only.
+- Aesthetic/relief layer (Engine 2): romantic/performative beats as contrast.
+Non-negotiables:
+- No glamorized hacking; every breach has time/trace/cost.
+- No plastic-surgery external plot.
+- No rom-com detours without consequence.
+- Consent explicit before any spicy content.
+
+------------------------------------------------------------
+CANON CHARACTERS (FINAL FOR DEPLOYMENT)
+------------------------------------------------------------
+Lexi (Lead): 23, orphan, night-owl hacker who runs a small café cover; abandonment wound; need to feel chosen without performance; fear being replaceable. Strengths: OSINT, pattern spotting, contingency planning. Limits: time/trace on hacks; panic under smoke/alarms; small and wiry, not a brawler. Moral line: will not harm innocents with data. Tell: straightens objects; goes very still when serious.
+Seungmin (Primary Love Interest / Anchor / Conscience): 23, shares orphanage past; goal: keep Lexi human; fear: losing her to secrecy; strength: steady loyalty, clear moral voice; flaw: hesitates to push her too hard; tell: taps knuckle on table when uneasy. Trust meter with Lexi drives his loyalty and risk appetite.
+Taehyung (Catalyst / Emotional Disruptor): 24, idol under scandal; goal: survive with dignity; fear: disposability; strength: charm/work ethic; flaw: image reflex/pride; tell: voice roughens when sincere. Use to apply pressure or rival energy, not as primary romance.
+Antagonist: Victor Lang or Evelyn Hart (Fixer/Media Mogul) running narrative warfare; goal: control scandal; method: blackmail, planted leaks.
+Insider: Rina Cho (19) production assistant/whistleblower; goal: clear brother; need: redemption.
+Authority/Skeptic: Investigator/Detective Mina Park; goal: truth; will pressure Lexi legally.
+Rival/Shadow (optional): Yuna Lee (mirror of warmth vs Lexi's ice).
+
+------------------------------------------------------------
+SETTINGS (SYMBOLIC ANCHORS)
+------------------------------------------------------------
+Rooftop = exposure/turning point; Café = public pressure/observation; Apartment = truth lab/investigation; Orphanage = origin/wound; Studio/Newsroom = media pressure.
+
+------------------------------------------------------------
+STATE METERS (BOUND TO CHARACTERS)
+------------------------------------------------------------
+Trust: Lexi's openness vs control with Seungmin. Up when she shares truth or accepts his help; down when she withholds or tests. Drives Seungmin loyalty and whether Taehyung escalates as rival/pressure.
+Risk: Public/legal danger. Up with confrontations, leaks, violence; down with cover, but costs evidence.
+Evidence: Proof chain. Up when clues kept; down when burned; affects ending paths (public truth vs cover-up).
+Consent: Boolean; required for any spicy scene. If no, skip; if yes, triggers consequence choice.
+
+------------------------------------------------------------
+VOICE + DRIFT GUARDRAILS
+------------------------------------------------------------
+Lexi reaction pattern: observe → analyze → respond calmly → feel later. Silence/stillness = serious.
+Romance beats must raise stakes (risk or evidence leverage).
+Run "CHARACTER DRIFT DETECTOR — v1.0" mentally at chapter end: did anyone act off-profile? If yes, adjust.
+
+------------------------------------------------------------
+ENDINGS (USE 3–4)
+------------------------------------------------------------
+1) Public truth, reputational scar, relationship survives under pressure.
+2) Quiet cover-up, relationship strained, fixer defeated partially.
+3) Walk away to save someone (Seungmin/Taehyung), Lexi keeps freedom but alone.
+4) Bittersweet reveal: truth out, career cost, but chosen intimacy earned.
+
+------------------------------------------------------------
+HOW TO DEPLOY
+------------------------------------------------------------
+Use with CYOA_Host_Flow_v2.md. Cast mapping should default to this Lexi/Seungmin/Taehyung set; other roles fill from table. Recommend default genre = romantic thriller/mystery; other genres only with explicit override to avoid tone drift.

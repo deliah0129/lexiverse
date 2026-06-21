@@ -6,32 +6,38 @@ Main **canon workspace** for the LexiVerse fictional universe.
 
 ```powershell
 cd ~/lexiverse
-grok inspect          # verify rules load
-grok -w lexiverse     # start a worktree session
+grok inspect                    # verify rules load (expect 5 instruction files)
+code lexiverse.code-workspace   # open in VS Code / Cursor
 ```
+
+Say **start** in a Grok session here to run the CYOA host flow (see `prompts/sources/`).
 
 ## Structure
 
 ```
 lexiverse/
-├── AGENTS.md                 # Project instructions (Grok auto-loads)
-├── .grok/rules/
-│   ├── cultural-realism.md   # Cultural authenticity rules
-│   └── mature-cinematic.md   # Mature cinematic craft rules
+├── AGENTS.md                      # Project instructions (Grok + Cursor auto-load)
+├── lexiverse.code-workspace       # One-click workspace open
+├── .grok/rules/                   # Grok agent rules
+│   ├── cultural-realism.md
+│   └── mature-cinematic.md
+├── .cursor/rules/                 # Cursor mirror (same rules)
 ├── canon/
-│   ├── continuity-index.md   # Master change ledger
+│   ├── continuity-index.md        # Master change ledger
 │   ├── timeline.md
 │   ├── world-bible.md
 │   └── glossary.md
 ├── characters/
 │   ├── _template-character-bible.md
-│   ├── protagonists/
-│   └── supporting/
+│   ├── protagonists/              # Lexi, Seungmin, Taehyung
+│   └── supporting/                # Rina, Mina, antagonist pool
 └── prompts/
+    ├── master-prompt-v2.md        # Distilled generation rules
     ├── scene-generation.md
     ├── character-voice.md
     ├── revision-pass.md
-    └── canon-check.md
+    ├── canon-check.md
+    └── sources/                   # Full Canon Master + Master Prompt copies
 ```
 
 ## Workflow
